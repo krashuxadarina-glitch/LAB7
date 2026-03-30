@@ -197,47 +197,59 @@
 * Відкрила термінал у Linux.  
 * Ввела команду pwd, щоб дізнатися, в якій папці знаходжуся.
 
-  ![][image1]
+<img width="364" height="55" alt="image" src="https://github.com/user-attachments/assets/9ec12681-3566-49bd-81bf-c49a57b5d787" />
+
 
 * Використала ls \-l для перевірки наявних файлів.
 
-  ![][image2]
+<img width="740" height="513" alt="image" src="https://github.com/user-attachments/assets/d9a2ce4f-948b-44cc-a67a-f0f78c104453" />
+
 
 * Мета: переконатися, що скрипт буде створено у потрібній папці.
 
 **2️⃣ Створення скрипту**
 
 * Ввела команду:
+```
+nano myscript.sh
+```
+<img width="514" height="32" alt="image" src="https://github.com/user-attachments/assets/5019c44d-9bca-4cb8-ae64-2189b3106281" />
 
-nano myscript.sh  
-![][image3]
 
-* В редакторі nano ввела скрипт повністю:![][image4]  
+* В редакторі nano ввела скрипт повністю:
+<img width="729" height="554" alt="image" src="https://github.com/user-attachments/assets/d569c00b-8aa3-4cde-89fb-6543ad6618df" />
+
 * Мета: скрипт виводить привітання, дату, інформацію про систему та апаратну конфігурацію.
 
 **3️⃣ Збереження та вихід з редактора**
 
 * Натиснула Ctrl \+ O → Enter → файл збережено.  
-* Натиснула Ctrl \+ X → вийшла з редактора.![][image5]  
+* Натиснула Ctrl \+ X → вийшла з редактора.
+<img width="635" height="191" alt="image" src="https://github.com/user-attachments/assets/64813b8b-66e4-4495-953a-ac299834eedb" />
+
 * Мета: файл готовий до запуску.
 
 **4️⃣ Робимо скрипт виконуваним**
 
 * Ввела команду:
-
+```
 chmod \+x myscript.sh
-
+```
 * Мета: надати прав на виконання скрипту.
 
-  ![][image6]![][image7]
+<img width="721" height="457" alt="image" src="https://github.com/user-attachments/assets/11befac1-76be-476e-bbf0-469ac6c146cc" />
+<img width="722" height="457" alt="image" src="https://github.com/user-attachments/assets/50d2a077-b23e-4b22-9bf0-1a7e810eb067" />
+
 
 **5️⃣ Запуск скрипту**
 
 * Ввела команду:
-
+```
 ./myscript.sh
+```
+<img width="756" height="491" alt="image" src="https://github.com/user-attachments/assets/f8179984-daa4-4c5f-9f19-21e650a6e60b" />
+<img width="755" height="495" alt="image" src="https://github.com/user-attachments/assets/c612972c-d334-4999-8800-5ebadc0a0dbf" />
 
-![][image8]![][image9]
 
 * Результат: на екрані з’явилось привітання, дата, інформація про систему, процесор, RAM, диск, відеокарта, мережеві адаптери.  
 * Мета: перевірити, що скрипт працює коректно.
@@ -253,7 +265,9 @@ chmod \+x myscript.sh
 * Відеокарта: lspci | grep \-i vga.  
 * Мережеві адаптери: lspci | grep \-i ethernet.
 
-![][image10]![][image11]
+<img width="769" height="493" alt="image" src="https://github.com/user-attachments/assets/8b3d8520-2567-4563-86a4-597b0ef3c8fd" />
+<img width="756" height="277" alt="image" src="https://github.com/user-attachments/assets/ca913bb2-3bd0-444a-8be2-9f02cbaa3535" />
+
 
 Відповіді на контрольні запитання:
 
@@ -270,7 +284,8 @@ chmod \+x myscript.sh
 
      x86\_64
 
-    ![][image12]
+<img width="744" height="362" alt="image" src="https://github.com/user-attachments/assets/47bb50c7-464c-4ea0-ae7e-3a99e9843ea4" />
+
 
 * lscpu  
   * Виводить детальну інформацію про процесор і його конфігурацію.  
@@ -300,7 +315,8 @@ chmod \+x myscript.sh
 
      free \-h
 
-    ![][image13]
+ <img width="747" height="108" alt="image" src="https://github.com/user-attachments/assets/b1b27b37-df2e-4739-8552-0b17a00bfdba" />
+
 
      Вивід:
 
@@ -354,7 +370,8 @@ chmod \+x myscript.sh
 * if/else роблять скрипт розумним, приймають рішення.  
 * Цикли дозволяють автоматизувати повторювані дії.
 
-![][image14]
+<img width="630" height="301" alt="image" src="https://github.com/user-attachments/assets/79f463b9-3948-431c-a93a-4e4c4ce81b4c" />
+
 
 **4️⃣ Які команди для перегляду стану підключення периферійних пристроїв можна використати в терміналі?**
 
@@ -369,7 +386,8 @@ chmod \+x myscript.sh
 * lsblk — показує підключені диски і розділи.  
 * lshw — детальна інформація про апаратні пристрої.
 
-![][image15]
+<img width="754" height="310" alt="image" src="https://github.com/user-attachments/assets/46efc5ba-f4f8-409f-8362-723f1140a188" />
+
 
 **5️⃣ Які можливості застунку gparted?**
 
@@ -383,11 +401,9 @@ chmod \+x myscript.sh
   * Підтримує багато файлових систем: ext4, NTFS, FAT32, btrfs тощо.  
 * Перевага: зручний графічний інтерфейс порівняно з командним рядком.
 
-  ![][image16]
+<img width="802" height="626" alt="image" src="https://github.com/user-attachments/assets/dd24f00a-4132-4f77-a866-f80dff7161b9" />
 
-  ![][image17]
-
-![][image18]
+<img width="786" height="252" alt="image" src="https://github.com/user-attachments/assets/04be2aa8-8e1f-4876-a558-49ba97af969a" />
 
 | Term | Description |
 | :---- | :---- |
